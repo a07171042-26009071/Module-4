@@ -30,21 +30,25 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-dictionary = {'banana': 'yellow', 'apple': 'red', 'grapes': 'green', 'orange': 'orange'}
+```python
+dictionary = {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'kiwi': 'green'}
+
+sorted_by_keys = dict(sorted(dictionary.items()))
+sorted_by_values = dict(sorted(dictionary.items(), key=lambda item: item[1]))
 
 print("Original Dictionary:", dictionary)
-
-sort_keys = dict(sorted(dictionary.items()))
-print("Sorted by Keys:", sort_keys)
-
-sort_values = dict(sorted(dictionary.items(), key=lambda item: item[1]))
-print("Sorted by Values:", sort_values)
+print("Sorted by Keys:", sorted_by_keys)
+print("Sorted by Values:", sorted_by_values)
+```
 
 ## Sample Output
-Original Dictionary: {'banana': 'yellow', 'apple': 'red', 'grapes': 'green', 'orange': 'orange'}
 
-Sorted by Keys: {'apple': 'red', 'banana': 'yellow', 'grapes': 'green', 'orange': 'orange'}
+```text
+Original Dictionary: {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'kiwi': 'green'}
+Sorted by Keys: {'apple': 'red', 'banana': 'yellow', 'grape': 'purple', 'kiwi': 'green'}
+Sorted by Values: {'kiwi': 'green', 'grape': 'purple', 'apple': 'red', 'banana': 'yellow'}
+```
 
-Sorted by Values: {'grapes': 'green', 'orange': 'orange', 'apple': 'red', 'banana': 'yellow'}
 ## Result
-Thus, the Python program to sort a dictionary alphabetically by its keys and values using the sorted() function was successfully executed.
+
+The Python program sorting a dictionary by keys and by values was executed and verified successfully.
