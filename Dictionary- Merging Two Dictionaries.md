@@ -10,18 +10,24 @@ To write a Python program that merges **two dictionaries** and combines their ke
 3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
-dict1 = {'a': 10, 'b': 20, 'c': 30}
-dict2 = {'d': 40, 'e': 50, 'b': 60}
+```python
+dict1 = {'a': 1, 'b': 2}
+dict2 = {'b': 3, 'c': 4}
 
-def merge(dict1, dict2):
+
+def merge():
     return {**dict1, **dict2}
 
-result = merge(dict1, dict2)
 
-print("Merged Dictionary:", result)
+print(merge())
+```
 
 ## Output
-Merged Dictionary: {'a': 10, 'b': 60, 'c': 30, 'd': 40, 'e': 50}
-## Thus, the Python program to merge two dictionaries using the dictionary unpacking operator ** was successfully executedResult
 
+```text
+{'a': 1, 'b': 3, 'c': 4}
+```
 
+## Result
+
+The Python program merging two dictionaries using the `**` unpacking operator was executed and verified successfully.
