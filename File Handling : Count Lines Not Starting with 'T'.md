@@ -13,40 +13,28 @@ To write a Python program that counts the number of lines in a text file `story.
 
 ## 🧾 Program
 ```python
-class Calculation1:
-    def Summation(self, a, b):
-        return a + b
-
-
-class Calculation2:
-    def Subtraction(self, a, b):
-        return a - b
-
-
-class Derived(Calculation1, Calculation2):
-    def Division(self, a, b):
-        return a / b
-
-
-x = float(input("Enter the first number: "))
-y = float(input("Enter the second number: "))
-
-calc = Derived()
-print("Summation:", calc.Summation(x, y))
-print("Subtraction:", calc.Subtraction(x, y))
-print("Division:", calc.Division(x, y))
+with open("story.txt", "r") as file:
+    count = 0
+    for line in file:
+        if not line.startswith('T'):
+            count += 1
+print("Number of lines not starting with 'T':", count)
 ```
 
-## Output Example
+## Output
+
+Sample `story.txt`:
+```text
+The sun rises in the east.
+A quick brown fox jumps.
+Today is a good day.
+Python is fun.
+```
 
 ```text
-Enter the first number: 20
-Enter the second number: 5
-Summation: 25.0
-Subtraction: 15.0
-Division: 4.0
+Number of lines not starting with 'T': 2
 ```
 
 ## Result
 
-The Python program demonstrating multiple inheritance with `Calculation1`, `Calculation2`, and `Derived` was executed and verified successfully.
+The Python program counting lines in `story.txt` not starting with `'T'` was executed and verified successfully.
